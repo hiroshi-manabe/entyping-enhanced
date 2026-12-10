@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.pyc
+dist/
+tmp/screenshots/
+# Publish only the bundled course files. Local course material stays untracked.
+/content/**
+!/content/README.md
+!/content/jhs1_typing_500/
+!/content/jhs1_typing_500/content.json
+!/content/jhs1_typing_500/source/
+!/content/jhs1_typing_500/source/jhs1_typing_500_sentences.csv
+!/content/jhs1_typing_500/audio/
+!/content/jhs1_typing_500/audio/item_0000[1-9].mp3
+!/content/jhs1_typing_500/audio/item_000[1-9][0-9].mp3
+!/content/jhs1_typing_500/audio/item_00[1-4][0-9][0-9].mp3
+!/content/jhs1_typing_500/audio/item_00500.mp3
+/workspace/
+node_modules/
+.wrangler/

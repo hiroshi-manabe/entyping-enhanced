@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f8f2" />
+    <meta
+      name="description"
+      content="Practice English typing with bilingual lessons, recorded dictation, short daily exercises, and personal feedback."
+    />
+    <title>Practice studio · Entyping</title>
+    <link rel="icon" href="./assets/key.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./studio/studio.css" />
+    <link rel="stylesheet" href="./studio/trainer.css" />
+    <link rel="stylesheet" href="./studio/library.css" />
+    <script type="module" src="./studio/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="wordmark" href="#/studio" aria-label="Entyping studio"
+          ><img
+            src="./assets/key.svg"
+            width="36"
+            height="36"
+            alt=""
+          />entyping</a
+        >
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="#/studio" data-page="studio"
+            ><i data-icon="studio"></i>Studio</a
+          >
+          <a href="#/library" data-page="library"
+            ><i data-icon="book"></i>Library</a
+          >
+          <a href="#/progress" data-page="progress"
+            ><i data-icon="chart"></i>Progress</a
+          >
+        </nav>
+        <button
+          id="preferences"
+          class="icon-button"
+          aria-label="Settings"
+          title="Settings"
+        >
+          <i data-icon="settings"></i>
+        </button>
+      </div>
+    </header>
+    <main id="main" class="workspace" tabindex="-1">
+      <noscript>Please enable JavaScript to use the typing studio.</noscript>
+    </main>
+    <footer class="site-footer">
+      <span>Entyping Enhanced</span
+      ><a href="./classic.html"
+        >Classic Entyping <i data-icon="external"></i
+      ></a>
+    </footer>
+    <dialog id="studio-dialog" aria-labelledby="dialog-title"></dialog>
+  </body>
+</html>
